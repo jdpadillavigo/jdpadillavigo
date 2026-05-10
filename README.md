@@ -4,26 +4,31 @@
 
 <div align="center">
   
-  ![](https://readme-typing-svg.herokuapp.com?font=ROBOT&pause=1000&size=25&color=39FF14&background=00000000&center=true&vCenter=true&width=490&lines=%3E+Welcome+to+my+GitHub+profile...!)
+  ![](https://readme-typing-svg.herokuapp.com?font=ROBOT&pause=1000&size=25&color=FF0000&background=00000000&center=true&vCenter=true&width=490&lines=%3E+Welcome+to+my+GitHub+profile...!)
   
 </div>
 
 ## <picture><img src="./Gifs/programmer.gif" width=35px alt="programmer" /></picture> About me
 
-I am a fourth-year Systems Engineering student at the [University of Lima](https://www.ulima.edu.pe/) (top fifth), with solid knowledge of Python, C, C++, Java, Excel, Visual Basic for Applications (VBA), Power BI and experience in web development using HTML, CSS, JavaScript, React.js and Git. I am a creative, persistent and team-oriented person, always looking for the best solution to problems.
+I am a fifth-year Systems Engineering student at the [University of Lima](https://www.ulima.edu.pe/) (top fifth), with solid knowledge of Python, C, C#, C++, Java, TypeScript, Express.js, PostgreSQL, Docker, Kotlin, Spring Boot, and agile methodologies such as Scrum. I have experience in web development using HTML, CSS, JavaScript, React.js, Vite.js, and Git. I am passionate about software development, particularly in developing web and mobile applications, both frontend and backend.
 
 ## <picture><img src="./Gifs/skills.gif" width=35px alt="skills" /></picture> Skills
 
 <div align="center">
   <img
-    title="HTML, CSS, JavaScript, React.js, Vite.js, NPM, Git"
-    src="https://skillicons.dev/icons?i=html,css,js,react,vite,npm,git"
+    title="HTML, CSS, JavaScript, TypeScript, React.js, Vite.js, Git"
+    src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,git"
     alt="skills1"
   />
   <img
-    title="Python, Java, C, C++, Haskell, PHP, Figma, VSCode"
-    src="https://skillicons.dev/icons?i=py,java,c,cpp,haskell,php,figma,vscode"
+    title="Python, Java, C, C#, C++, Kotlin, Android Studio"
+    src="https://skillicons.dev/icons?i=py,java,c,cs,cpp,kotlin,androidstudio"
     alt="skills2"
+  />
+  <img
+    title="Spring Boot, .NET, Express.js, PostgreSQL, MongoDB, Docker, Figma"
+    src="https://skillicons.dev/icons?i=spring,dotnet,express,postgres,mongodb,docker,figma"
+    alt="skills3"
   />
 </div>
 
